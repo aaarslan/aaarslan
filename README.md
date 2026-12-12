@@ -11,7 +11,6 @@ Frontend-first engineer building enterprise React and TypeScript systems at Delu
 - **[Marx](https://github.com/aaarslan/marx)** — Native desktop workbench (Go, Wails, React, TypeScript, SQLite) built to streamline Checkmarx One scan investigation and reviewable remediation from the CLI. · [Field note](https://aaarslan.com/field-notes/marx-preserving-uncertain-submissions)
 - **[Skillcheck](https://github.com/aaarslan/skill-check)** — Local-first LLM skill analyzer (React 19, strict TypeScript, Node CLI, 97 tests) with structural diffing, deterministic scoring, and prompt-injection review. · [Live demo](https://skillchck.netlify.app/)
 - **[PixelParity](https://github.com/aaarslan/pixelparity)** — Privacy-first Manifest V3 Chrome extension for inspecting viewport, zoom, and breakpoint behavior with reproducible builds and cross-platform CI. · [Chrome Web Store](https://chromewebstore.google.com/detail/pixelparity-precision-dis/nobkjipoljcbnldmicopkjkbinggcipa)
-- **[Q Studio](https://github.com/aaarslan/qStudio)** — Local macOS studio for QwenCloud image, video, and speech workflows with typed jobs, inspectable requests, and macOS Keychain storage.
 - **[ai-setup](https://github.com/aaarslan/ai-setup)** — Lightweight, tool-agnostic setup for coding agents: shared `AGENTS.md` working agreements, on-demand skills, and deterministic `PreToolUse` safety hooks across Claude Code, Codex CLI, and Antigravity.
 
 ## Selected Field Notes
