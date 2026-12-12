@@ -1,30 +1,37 @@
 # Abdallah Arslan
 
-**Senior Software Engineer at Deluxe**
+**Senior Software Engineer · UI Craft & Applied AI**
 
-At Deluxe, I work on enterprise web software with React and TypeScript. My independent work explores what an AI workflow should do when it doesn’t have enough evidence to act.
+Frontend-first engineer building enterprise React and TypeScript systems at Deluxe (R360+ receivables platform), alongside local-first developer tools and applied-AI workflows. I focus on thoughtful interaction design, typed contracts, and verification that catches drift before users do.
 
-[Portfolio](https://aaarslan.com/) · [Résumé](https://aaarslan.com/abdallah-arslan-resume.pdf) · [Engineering experience](https://aaarslan.com/work/r360) · [LinkedIn](https://www.linkedin.com/in/abdallah-arslan/)
+[Portfolio](https://aaarslan.com/) · [Craft](https://aaarslan.com/craft) · [Field Notes](https://aaarslan.com/field-notes) · [Résumé](https://aaarslan.com/abdallah-arslan-resume.pdf) · [LinkedIn](https://www.linkedin.com/in/abdallah-arslan/)
 
-## Try the work
+## Selected Projects
 
-1. **[Investigation Workbench](https://aaarslan.com/work/investigations)** · Remove the rollout records from a recorded investigation. The onboarding drop is still visible, but the workbench withholds its recommendation.
-2. **[Software Factory](https://aaarslan.com/work/software-factory)** · Open “Green checks, newer code.” The lab shows why passing checks on an older commit can’t clear the current patch.
-3. **[Dispatch](https://aaarslan.com/work/dispatch)** · Try “Two plausible owners.” Instead of picking a team, Dispatch asks for more evidence and leaves the decision with the maintainer.
+- **[Marx](https://github.com/aaarslan/marx)** — Native desktop workbench (Go, Wails, React, TypeScript, SQLite) built to streamline Checkmarx One scan investigation and reviewable remediation from the CLI. · [Field note](https://aaarslan.com/field-notes/marx-preserving-uncertain-submissions)
+- **[Skillcheck](https://github.com/aaarslan/skill-check)** — Local-first LLM skill analyzer (React 19, strict TypeScript, Node CLI, 97 tests) with structural diffing, deterministic scoring, and prompt-injection review. · [Live demo](https://skillchck.netlify.app/)
+- **[PixelParity](https://github.com/aaarslan/pixelparity)** — Privacy-first Manifest V3 Chrome extension for inspecting viewport, zoom, and breakpoint behavior with reproducible builds and cross-platform CI. · [Chrome Web Store](https://chromewebstore.google.com/detail/pixelparity-precision-dis/nobkjipoljcbnldmicopkjkbinggcipa)
+- **[Q Studio](https://github.com/aaarslan/qStudio)** — Local macOS studio for QwenCloud image, video, and speech workflows with typed jobs, inspectable requests, and macOS Keychain storage.
+- **[ai-setup](https://github.com/aaarslan/ai-setup)** — Lightweight, tool-agnostic setup for coding agents: shared `AGENTS.md` working agreements, on-demand skills, and deterministic `PreToolUse` safety hooks across Claude Code, Codex CLI, and Antigravity.
 
-[Recorded agent runs](https://aaarslan.com/#agent-evidence) show the research, drafting, and review handoffs behind this work. Start with E01: copying a rendered draft dropped a citation; passing the original JSON kept it.
+## Selected Field Notes
 
-## Other projects
+I write short, evidence-driven notes on [aaarslan.com/field-notes](https://aaarslan.com/field-notes) about what holds up and what breaks when building with AI systems:
 
-- **[Marx](https://github.com/aaarslan/marx)** · A desktop workbench for moving from Checkmarx findings to reviewable remediation. [Engineering decisions](https://aaarslan.com/work/marx)
-- **[Skillcheck](https://github.com/aaarslan/skill-check)** · A browser and offline CLI for reviewing agent skill files and comparing revisions. [Case study](https://aaarslan.com/work/skillcheck)
-- **[PixelParity](https://github.com/aaarslan/pixelparity)** · A Chrome extension for inspecting and comparing viewport and display metrics. [Workflow](https://aaarslan.com/work/pixelparity)
-- **[Agent Engineering Rules](https://github.com/aaarslan/agent-engineering-rules)** · An archived collection of project-local guidance for coding agents.
+- **[Mandatory preflights and API-contract browser fixtures](https://aaarslan.com/field-notes/preflights-and-contract-generated-browser-fixtures)** — Catching invented UI components and stale mocks before PR review with OpenAPI and Playwright.
+- **[Designing the interface around an interruptible AI task](https://aaarslan.com/field-notes/interfaces-for-interruptible-ai-work)** — Revision-locked frontend state contracts for cancellation, stale bases, and idempotent applies.
+- **[Your rules file is not being read](https://aaarslan.com/field-notes/your-rules-file-is-not-being-read)** · **[Retiring AER](https://aaarslan.com/field-notes/retiring-aer)** — Measuring real rule-load rates (13.2%) and retiring heavy agent-rule packs as frontier models outgrew them.
+- **[Agents patch symptoms until you stop them](https://aaarslan.com/field-notes/agents-patch-symptoms-until-you-stop-them)** — Why line-level review loops reward local workarounds instead of root-cause fixes.
+- **[Designing retrieval that respects permissions](https://aaarslan.com/field-notes/retrieval-permissions-before-prompts)** — Caller-scoped retrieval, revocation consistency, and verified citations.
 
-I write about the decisions behind these projects in my [field notes](https://aaarslan.com/field-notes).
+## Core Stack
 
-## Credentials & contact
+- **Frontend & UI:** React 19, TypeScript, Next.js, Vite, Design Systems, Accessibility (WCAG 2.2 AA)
+- **Backend & Systems:** Node.js, Go, Python, SQLite, OpenAPI, Cloudflare Workers, AWS
+- **Applied AI:** Agent workflows & harnesses, MCP, contract-driven Playwright verification, evaluation
+
+## Credentials & Contact
 
 **AWS Certified Cloud Practitioner** — renewed **October 5, 2026**; valid through **October 5, 2029**. [Verify on Credly](https://www.credly.com/badges/6c3d93f4-59c3-48b4-88fe-3ebe1c70e9a6/public_url).
 
-Based in the Atlanta area. For engineering conversations and collaboration: [arslan.abdallah@gmail.com](mailto:arslan.abdallah@gmail.com).
+Based in Atlanta, GA (open to remote). Reach me at [arslan.abdallah@gmail.com](mailto:arslan.abdallah@gmail.com).
